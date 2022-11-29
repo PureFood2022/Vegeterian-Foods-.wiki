@@ -1,0 +1,9 @@
+Being a vegetarian means that your body faces more and more challenges to provide enough nutrients. Medical care experts have actually developed a vegetarian food pyramids that help to identify the vegetarian foods to maintain good health. Wagon or not, everyone can take some guide lessons.
+
+The pyramid was developed by researchers at Arizona State University and, such as food pyramids, includes 5 layers. Naturally, dairy products and meat products are excluded from the [vegetarian food available in Dubai](https://www.purefood.me/). Instead, it contains all grains, proteins, nuts and seeds, vegetables and fruits, as well as oils that vegetables must be used. Although this is a healthy lifestyle choice, Aryano does not mean that a person is free from measures to control the part, especially if they are overweight.
+
+In medicine, there is no magic or treatment pill that can cure everything that is oilrs. Similarly, vegetarians should not rely on any kind of food to provide all these nutrients. In fact, using the same kind of food every day can prevent sensitivity and food allergy problems. Vegetable food pyramid helps to provide various options and combinations to select a vegetarian in this regard.
+
+In addition to the sensitive control of the parts, being a vegetarian does not mean that it condemns the life of a soft rabbit. Vegetables and grains can be cooked in different and tasty ways. The first step to take is to follow vegetable foods that are more familiar with branches to try something more brave. Consider the peanuts that a trampoline for bumps, fermented soybean ampanada, is a good source of protein.
+
+Vegetable food pyramid is just one leader for a different lifestyle. Things of the downturn, it is better to slow things and to take wisdom. Read both on this topic and you can surprise you with the recipes you eventually think!
